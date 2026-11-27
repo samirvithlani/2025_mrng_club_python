@@ -1,0 +1,53 @@
+python:
+----->
+1)web applications:
+2)Data sci [ai,ml,gen ai........] 80:20
+3)Desktop application
+4)Robotics
+
+<------>
+1) dynamically typed prog lang:
+	when we declare variable we dont have to speify data type...
+	js,python,php..
+2) statically type prog lang:
+	when we declare variable we have to speify data type...
+	c,cpp,java
+
+scripting / programming 
+html css js / c,cpp,java
+python
+
+<------>
+vs code
+
+.c .cpp .java .py
+
+--->
+compiler / interpreter
+
+
+typecast:
+implicit typecast:
+explicit typecast:
+
+int x=100.90;
+100
+float p = 100;
+100.00
+
+int x = int(10.90);
+10
+
+float p =float(10);
+10.00
+
+
+
+
+
+
+
+
+
+
+	
