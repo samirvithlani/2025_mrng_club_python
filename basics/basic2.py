@@ -10,3 +10,5 @@ print("type of no = ",type(no))
 
 pers = float(input("enter pers :"))
 print("pers = ",pers)
+
+

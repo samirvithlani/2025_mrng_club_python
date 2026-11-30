@@ -42,12 +42,36 @@ float p =float(10);
 10.00
 
 
+type of operators:
+unery operators:
+	++a,
+binary operators
+ternery operators:
+?:
+
+1)arithmetic op:
+	+,-,*,/,%,//,**
+2)asignment op:
+	=,
+3)relational op:
+	==,!=,<,>...
+4)logical op:
+	and or not
+5)bitwise op:
+	&,|,<<,>>,^
+
+
+6)membership op:
+in ,not in
+7)identity operator:
+	is ,is not
 
 
 
-
-
-
+decision making statmemts:
+if else
+switch case [match case]
+loops
 
 
 	
