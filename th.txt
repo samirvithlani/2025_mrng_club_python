@@ -74,4 +74,19 @@ switch case [match case]
 loops
 
 
-	
+type of loops:
+entry contorol:
+	for while
+*exit control loop:	
+	do while
+
+for :no of iteration if fixed
+while:no of iteration if fixed
+
+
+'''
+for(i=0;i<=10;i++){
+	....
+}
+
+range() function
