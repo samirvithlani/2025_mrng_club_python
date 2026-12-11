@@ -90,3 +90,20 @@ for(i=0;i<=10;i++){
 }
 
 range() function
+
+
+char --> char[]
+
+string - str
+
+string :
+"ROYAL"
+01234
+
+string stores data in index:
+string is immutable
+string is iterable:
+string is supstritable
+string allows neg indexing..
+string allows slicing..
+string allows duplicate char
