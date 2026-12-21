@@ -107,3 +107,8 @@ string is supstritable
 string allows neg indexing..
 string allows slicing..
 string allows duplicate char
+
+
+
+
+
